@@ -1,4 +1,4 @@
-<b>Uber 2024 DataSet Analysis<b>
+<b>Uber 2024 DataSet Analysis</b>
 <hr>
 <p><b>Complete Exploratory data analysis on Uber's 2024 :</b><br>
 <ul>
